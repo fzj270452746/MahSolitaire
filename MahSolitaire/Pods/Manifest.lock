@@ -1,0 +1,34 @@
+PODS:
+  - Adjust (5.6.2):
+    - Adjust/Adjust (= 5.6.2)
+  - Adjust/Adjust (5.6.2):
+    - AdjustSignature (= 3.67.0)
+  - AdjustSignature (3.67.0)
+  - Alamofire (5.11.2)
+  - FMDB (2.7.12):
+    - FMDB/standard (= 2.7.12)
+  - FMDB/Core (2.7.12)
+  - FMDB/standard (2.7.12):
+    - FMDB/Core
+
+DEPENDENCIES:
+  - Adjust
+  - Alamofire
+  - FMDB
+
+SPEC REPOS:
+  trunk:
+    - Adjust
+    - AdjustSignature
+    - Alamofire
+    - FMDB
+
+SPEC CHECKSUMS:
+  Adjust: 62ea53a252534df416676e7ac2f1558d60e6e39e
+  AdjustSignature: 9498705a4ac67b719e31828be4d74fbb8656950c
+  Alamofire: 400275dd1c6d87d95a041861d2a59da4b520a203
+  FMDB: 728731dd336af3936ce00f91d9d8495f5718a0e6
+
+PODFILE CHECKSUM: 9088400697fee87ca7fa314f5539a12facfa200f
+
+COCOAPODS: 1.16.2
